@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+.uv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.cursor/
+
+# OS
+.DS_Store
+Thumbs.db
+*.orig
+
+# Project specific - Generated files
+# Models (trained models should not be in git - too large and user-specific)
+models/
+*.pkl
+*.joblib
+*.h5
+*.ckpt
+
+# Reports (generated reports - exclude all, users can regenerate)
+reports/
+*.html
+*.png
+*.pdf
+*.txt
+!README.txt
+!REPORT_INTERPRETATION_GUIDE.md
+!requirements.txt
+
+# Data (generated datasets - keep structure but not actual data)
+# Exclude all CSV files except the required ones
+data/*.csv
+!data/.gitkeep
+!data/training_dataset.csv
+!data/new_production_dataset.csv
+
+# Logs
+*.log
+*.out
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+
+# Strange artifacts (if any)
+=*
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Environment variables
+.env
+.env.local
+
+# Streamlit
+.streamlit/
+
